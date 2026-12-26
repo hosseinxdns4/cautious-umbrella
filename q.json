@@ -39,7 +39,7 @@
         "security": "tls",
         "tlsSettings": {
           "allowInsecure": false,
-          "serverName": "auto-worker.mixed-anemone.workers.dev",
+          "serverName": "auto-worker.pond-prose.workers.dev",
           "alpn": ["http/1.1"],
           "fingerprint": "chrome"
         },
@@ -47,7 +47,7 @@
           "path": "/",
           "headers": {
             "remarks": "x",
-            "Host": "auto-worker.mixed-anemone.workers.dev"
+            "Host": "auto-worker.pond-prose.workers.dev"
           }
         }
       }
